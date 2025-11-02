@@ -1,0 +1,93 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.products .product-cards .card{
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 300px;
+    height: 400px;
+    margin: 15px;
+}
+.products .product-cards #first-card .card-header{
+    background-image: url('https://images.unsplash.com/photo-1593078166039-c9878df5c520?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Ym9vbWJveHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 200px;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+}
+.products .product-cards #second-card .card-header{
+    background-image: url('https://images.unsplash.com/photo-1610792516307-ea5acd9c3b00?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8c2Ftc3VuZyUyMHBob25lfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 200px;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+}
+.products .product-cards #third-card .card-header{
+    background-image: url('https://images.unsplash.com/photo-1543472750-506bacbf5808?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8d2lyZWxlc3MlMjBjaGFyZ2VyfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 200px;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+}
+.products .product-cards #fourth-card .card-header{
+    background-image: url('https://images.unsplash.com/photo-1681383064412-171e5bee5f6e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cm91dGVyfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 200px;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+}
+.products .product-cards .card .card-body{
+    padding: 10px;
+}
+p{
+    padding: 3px;
+}
+.products .product-cards #first-card .card-body{
+    background-color: brown;
+}
+.products .product-cards #second-card .card-body{
+    background-color: blueviolet;
+}
+.products .product-cards #third-card .card-body{
+    background-color: cadetblue;
+}
+.products .product-cards #fourth-card .card-body{
+    background-color: crimson;
+}
+.products .product-cards .card .card-footer{
+    border-top: 1px solid gray;
+    background-color: gray;
+    border-bottom-left-radius: 9px;
+    border-bottom-right-radius: 9px;
+}
+button{
+    margin: 8.5px;
+    background-color: rgb(33, 182, 33);
+    border-radius: 2px;
+    font-size: 12px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+}
+@media (max-width) {
+    body {
+        font-size: 18px;
+    }
+}
